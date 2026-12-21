@@ -13,3 +13,4 @@ jobs:
           distribution: temurin
           java-version: '21'
       - run: javac MiniRedisServer.java MiniRedisTest.java && java MiniRedisTest
+      - run: python3 test_network.py
